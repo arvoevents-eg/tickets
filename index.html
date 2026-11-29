@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARVO .EVENTS | Tickets &amp; booking</title>
+<meta name="description" content="ARVO .EVENTS tickets. Verified booking links for this week's picks in Cairo and Alexandria, and the list for ARVO's own nights.">
+<meta property="og:title" content="ARVO .EVENTS | Tickets">
+<meta property="og:description" content="Verified booking links for this week's picks, and the list for ARVO's own nights.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arvoevents-eg.github.io/tickets/">
+<link rel="icon" href="https://arvoevents-eg.github.io/favicon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#050505;--black-soft:#0b0b0b;--black-elev:#121212;
+  --white:#f4f4f0;--off-white:#c9c9c2;--silver:#8a8a8a;
+  --red:#b40000;--red-bright:#e2001a;
+  --line:rgba(244,244,240,.14);--line-strong:rgba(244,244,240,.28);
+  --font-display:'Space Grotesk','Helvetica Neue',Arial,sans-serif;
+  --font-body:'Inter','Helvetica Neue',Arial,sans-serif;
+  --font-mono:'IBM Plex Mono','Courier New',monospace;
+  --fs-hero:clamp(2.4rem,7.4vw,6rem);
+  --fs-xl:clamp(1.8rem,4.6vw,3.6rem);
+  --fs-body:clamp(.95rem,1.05vw,1.05rem);
+  --fs-small:.8125rem;--fs-micro:.6875rem;
+  --space-section:clamp(4rem,10vw,9rem);
+  --space-xl:clamp(2.25rem,5vw,4.5rem);
+  --space-lg:clamp(1.5rem,3vw,2.5rem);
+  --space-md:1.5rem;--space-sm:.75rem;
+  --margin-page:clamp(1.25rem,4vw,3.5rem);
+  --radius:2px;--nav-h:84px;--ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:var(--white);font-family:var(--font-body);font-size:var(--fs-body);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--white);outline-offset:4px}
+h1,h2,h3{font-family:var(--font-display);font-weight:500;line-height:.98;letter-spacing:-.01em;text-transform:uppercase;text-wrap:balance}
+.wrap{width:100%;max-width:1200px;margin-inline:auto;padding-inline:var(--margin-page)}
+.eyebrow,.label{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.18em;text-transform:uppercase;color:var(--silver)}
+.label{display:flex;align-items:center;gap:.9em;margin-bottom:var(--space-lg)}
+.label b{color:var(--white);font-weight:400}
+.label::after{content:"";flex:1;height:1px;background:var(--line)}
+.btn{display:inline-flex;align-items:center;gap:.6em;font-family:var(--font-mono);font-size:var(--fs-small);letter-spacing:.1em;text-transform:uppercase;padding:1em 1.75em;border-radius:var(--radius);border:1px solid var(--line-strong);transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease);white-space:nowrap}
+.btn-primary{background:var(--white);color:var(--black);border-color:var(--white)}
+.btn-primary:hover{background:var(--red-bright);border-color:var(--red-bright);color:var(--white)}
+.btn-ghost{background:transparent;color:var(--white)}
+.btn-ghost:hover{border-color:var(--white)}
+.grain{pointer-events:none;position:fixed;inset:0;z-index:200;opacity:.05;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+nav{position:sticky;top:0;z-index:500;height:var(--nav-h);background:rgba(5,5,5,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:100%}
+.wordmark{font-family:var(--font-display);font-weight:600;font-size:1.05rem;letter-spacing:.02em;text-transform:uppercase}
+.wordmark span{color:var(--red-bright)}
+nav ul{display:flex;align-items:center;gap:clamp(1rem,2.4vw,2.5rem);list-style:none}
+nav a{font-family:var(--font-mono);font-size:var(--fs-small);letter-spacing:.08em;text-transform:uppercase;position:relative;padding:.4em 0;color:var(--off-white)}
+nav a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--white);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+nav a:hover{color:var(--white)}nav a:hover::after{transform:scaleX(1)}
+nav a[aria-current="page"]{color:var(--white)}
+nav a[aria-current="page"]::after{transform:scaleX(1)}
+header.hero{padding:var(--space-xl) 0 var(--space-lg);border-bottom:1px solid var(--line)}
+.hero-top{display:flex;justify-content:space-between;gap:var(--space-md);flex-wrap:wrap;margin-bottom:var(--space-xl)}
+.hero h1{font-size:var(--fs-hero);max-width:20ch}
+.hero h1 span{color:var(--red-bright)}
+.hero p.sub{margin-top:var(--space-md);color:var(--off-white);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:var(--space-sm);margin-top:var(--space-lg)}
+section{padding-block:var(--space-section);border-bottom:1px solid var(--line)}
+section h2{font-size:var(--fs-xl);max-width:18ch}
+.lead{color:var(--off-white);max-width:56ch;margin-top:var(--space-lg)}
+.week{margin-top:var(--space-xl);border-top:1px solid var(--line)}
+.day{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:var(--space-lg);padding:var(--space-lg) 0;border-bottom:1px solid var(--line)}
+.dayh{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.18em;text-transform:uppercase;color:var(--white);padding-top:.4em}
+.dayh small{display:block;margin-top:.9em;color:var(--silver);letter-spacing:.16em}
+.ev{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.4em 1.5em;align-items:center;padding:1em 0;border-bottom:1px solid var(--line)}
+.ev:last-child{border-bottom:0}
+.evt{font-family:var(--font-display);font-weight:500;text-transform:uppercase;font-size:clamp(1.05rem,1.9vw,1.55rem);line-height:1.08;letter-spacing:-.01em;transition:color .3s var(--ease)}
+.evm{grid-column:1/2;color:var(--silver);font-family:var(--font-mono);font-size:var(--fs-small)}
+.evl{grid-column:2/3;grid-row:1/3;border:1px solid var(--line-strong);padding:.7em 1.1em;font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.18em;text-transform:uppercase;white-space:nowrap;border-radius:var(--radius);transition:background .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease)}
+.ev:hover .evt{color:var(--red-bright)}
+.ev:hover .evl{background:var(--white);border-color:var(--white);color:var(--black)}
+.weeknote{margin-top:var(--space-lg);color:var(--silver);font-size:var(--fs-small);max-width:64ch}
+.weeknote a{color:var(--off-white);border-bottom:1px solid var(--line-strong)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--space-lg);margin-top:var(--space-xl)}
+.step{border-top:1px solid var(--line-strong);padding-top:var(--space-md)}
+.step .n{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.18em;color:var(--red-bright)}
+.step h3{font-size:1.05rem;margin-top:.8em;letter-spacing:0}
+.step p{color:var(--silver);font-size:var(--fs-small);margin-top:.6em}
+.own{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:var(--space-xl);align-items:start}
+.own .panel{border:1px solid var(--line);background:var(--black-soft);padding:var(--space-lg)}
+.own .panel .eyebrow{color:var(--off-white)}
+.own .panel p{color:var(--silver);font-size:var(--fs-small);margin-top:.8em}
+.own .panel .btn{margin-top:var(--space-md)}
+dl.facts{margin-top:var(--space-md);border-top:1px solid var(--line)}
+dl.facts div{display:flex;justify-content:space-between;gap:1em;padding:.8em 0;border-bottom:1px solid var(--line)}
+dl.facts dt{font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.14em;text-transform:uppercase;color:var(--silver)}
+dl.facts dd{text-align:right;font-size:var(--fs-small)}
+footer{padding-block:var(--space-lg)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.75em;color:var(--silver);font-family:var(--font-mono);font-size:var(--fs-micro);letter-spacing:.18em;text-transform:uppercase}
+footer a{border-bottom:1px solid var(--line-strong)}
+@media(max-width:560px){nav ul li:not(:last-child){display:none}}
+@media(max-width:860px){
+  nav{height:64px}.wordmark{font-size:.95rem}
+  nav ul{gap:.9rem}nav a{font-size:.6875rem;letter-spacing:.06em}
+  .day{grid-template-columns:1fr;gap:.5em;padding:var(--space-md) 0}
+  .ev{grid-template-columns:1fr}
+  .evl{grid-column:1/2;grid-row:auto;justify-self:start;margin-top:.8em}
+  .steps{grid-template-columns:1fr;gap:var(--space-md)}
+  .own{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<nav><div class="wrap">
+<a class="wordmark" href="https://arvoevents-eg.github.io/">ARVO <span>.EVENTS</span></a>
+<ul>
+<li><a href="https://arvoevents-eg.github.io/#events">Events</a></li>
+<li><a href="https://arvoevents-eg.github.io/#studios">Studios</a></li>
+<li><a href="https://arvoevents-eg.github.io/#contact">Contact</a></li>
+<li><a href="./" aria-current="page">Tickets</a></li>
+</ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<div class="hero-top">
+<span class="eyebrow">ARVO .EVENTS / Tickets</span>
+<span class="eyebrow">Cairo &amp; Alexandria</span>
+</div>
+<h1>Book <span>the night.</span></h1>
+<p class="sub">Every event ARVO picks this week, with the organiser&rsquo;s own booking page. ARVO does not take payment here: you pay the organiser, you get their ticket.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#this-week">This week</a>
+<a class="btn btn-ghost" href="#own-nights">ARVO&rsquo;s own nights</a>
+</div>
+</div></header>
+
+<section id="this-week"><div class="wrap">
+<div class="label"><b>01</b> This week</div>
+<h2>Week of 30 Nov &ndash; 6 Dec 2026.</h2>
+<p class="lead">Scene Radar picks, night by night. Each link goes straight to the organiser&rsquo;s ticket page.</p>
+<div class="week">
+<div class="day">
+<div class="dayh">Mon 30 Nov<small>1 night</small></div>
+<div class="evs">
+<a class="ev" href="https://cairojazzclub.ticketsmarche.com/en/mawawil-seated/tickets-1280.html" target="_blank" rel="noopener"><span class="evt">Mawawil (Seated)</span><span class="evm">Cairo Jazz Club 610, Sheikh Zayed &middot; 20:00 &middot; EGP 600</span><span class="evl">Book</span></a>
+</div>
+</div>
+<div class="day">
+<div class="dayh">Thu 03 Dec<small>3 nights</small></div>
+<div class="evs">
+<a class="ev" href="https://www.ticketsmarche.com/event/amr-diab-live_9534" target="_blank" rel="noopener"><span class="evt">Amr Diab</span><span class="evm">Al Manara Arena, New Cairo &middot; 17:00 &middot; from EGP 1,250</span><span class="evl">Book</span></a>
+<a class="ev" href="https://cairojazzclub.ticketsmarche.com/en/sama-abdulhadi-hassan-abou-alam-sebzz/tickets-1277.html" target="_blank" rel="noopener"><span class="evt">Sama&#39; Abdulhadi &middot; Hassan Abou Alam &middot; Sebzz</span><span class="evm">Cairo Jazz Club 610 &middot; 20:00 &middot; EGP 1,400 &middot; 23+</span><span class="evl">Book</span></a>
+<a class="ev" href="https://cairoopera.org/en/calendar/lezginka1-12/" target="_blank" rel="noopener"><span class="evt">Lezginka</span><span class="evm">Alexandria Opera House, Sayed Darwish &middot; 20:00</span><span class="evl">Book</span></a>
+</div>
+</div>
+<div class="day">
+<div class="dayh">Fri 04 Dec<small>3 nights</small></div>
+<div class="evs">
+<a class="ev" href="https://www.ticketsmarche.com/event/Ghostly_Kisses_9054" target="_blank" rel="noopener"><span class="evt">Ghostly Kisses</span><span class="evm">ZED Park, Sheikh Zayed &middot; 21:00 &middot; from EGP 2,000 &middot; 16+</span><span class="evl">Book</span></a>
+<a class="ev" href="https://events.itstali.com/event/29" target="_blank" rel="noopener"><span class="evt">PLAYHAUS: Funk Edition w/ Sibil</span><span class="evm">Babbo&#39;s, Palm Hills &middot; 15:00</span><span class="evl">Book</span></a>
+<a class="ev" href="https://tickets.madinatywintermusicfestival.com/" target="_blank" rel="noopener"><span class="evt">Tamer Hosny</span><span class="evm">Open Air Mall, Madinaty &middot; 19:00 &middot; from EGP 950</span><span class="evl">Book</span></a>
+</div>
+</div>
+<div class="day">
+<div class="dayh">Sat 05 Dec<small>1 night</small></div>
+<div class="evs">
+<a class="ev" href="https://www.ticketsmarche.com/event/saint_levant_9629" target="_blank" rel="noopener"><span class="evt">Saint Levant</span><span class="evm">ZED Park, Sheikh Zayed &middot; 19:00 &middot; from EGP 2,250</span><span class="evl">Book</span></a>
+</div>
+</div>
+</div>
+<p class="weeknote">Prices and times as listed by the organisers when this page was updated. They can change, and lineups can change, so the ticket page is the final word. Missing a night? New dates drop on Instagram first: <a href="https://instagram.com/arvo_egypt" target="_blank" rel="noopener">@arvo_egypt</a>.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+<div class="label"><b>02</b> How booking works</div>
+<h2>Three steps, no middleman.</h2>
+<div class="steps">
+<div class="step"><span class="n">01</span><h3>Pick the night</h3><p>Choose an event above. Every listing carries the organiser&rsquo;s own booking link.</p></div>
+<div class="step"><span class="n">02</span><h3>Book on their page</h3><p>You pay the organiser directly, on their platform, at their price. Your card details never touch this site.</p></div>
+<div class="step"><span class="n">03</span><h3>Show their ticket</h3><p>The organiser sends the confirmation and the ticket. At the door it is their QR, not ours.</p></div>
+</div>
+</div></section>
+
+<section id="own-nights"><div class="wrap">
+<div class="label"><b>03</b> ARVO&rsquo;s own nights</div>
+<h2>Our nights, our list.</h2>
+<div class="own">
+<div>
+<p class="lead">ARVO&rsquo;s own nights are announced to the list before the public sale, with the venue and the price in the same message. No spam: one message per night.</p>
+<dl class="facts">
+<div><dt>Where</dt><dd>Alexandria first</dd></div>
+<div><dt>What</dt><dd>Techno &amp; deep house</dd></div>
+<div><dt>How</dt><dd>Email, one per night</dd></div>
+</dl>
+</div>
+<div class="panel">
+<span class="eyebrow">Join the list</span>
+<p>Send one email and you are on it. Nothing else is collected.</p>
+<a class="btn btn-primary" href="mailto:arvoevents.eg@gmail.com?subject=ARVO%20tickets%20list&amp;body=Add%20me%20to%20the%20ARVO%20tickets%20list.%0AName%3A%20%0ACity%3A%20">Join the list</a>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<span>ARVO .EVENTS</span>
+<a href="https://arvoevents-eg.github.io/">arvoevents-eg.github.io</a>
+<a href="https://instagram.com/arvo_egypt" target="_blank" rel="noopener">@arvo_egypt</a>
+</div></footer>
+</body>
+</html>
